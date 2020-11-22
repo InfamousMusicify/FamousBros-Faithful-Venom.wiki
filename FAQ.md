@@ -1,6 +1,6 @@
-## The Wiki is a pre-answered FAQ for now.  
+## The wiki is a pre-answered FAQ for now.  
 
-Q: Why can't I download Older pre-releases and releases of the pack?  
+Q: Why can't I download older pre-releases and releases of the pack?  
 A: Without a dedicated host, it is costly to store many 1gb~ files on most file hosts, therefore, from now on I will only be uploading the best working version of the pack for each version of Minecarft.  They will be compatible with all 1.x.x versions of that version of MC.  
 
 
