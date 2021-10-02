@@ -1,5 +1,17 @@
 ### Version History and Notes:
 # Minecraft 1.17-1.17.x:
+
+### 1.17 Pre-Release 2: (R-2)
+Added:  
+     
+     Level 1 texture (@Infamous)
+
+### 1.17 Pre-Release 2: (R-1)
+Changed:  
+     
+     Chakra (@Infamous)
+
+
 ### 1.17 Pre-Release 2: (Pr-2)
 Added:  
      
